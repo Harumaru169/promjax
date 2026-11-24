@@ -1,2 +1,4 @@
 /src/*.egg-info/
 __pycache__/
+docs/
+.DS_Store
